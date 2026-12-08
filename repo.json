@@ -1,0 +1,8 @@
+{
+  "name": "DuckChat",
+  "description": "Anonymous DuckDuckGo AI chat extension for CloudStream. No account, no login.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/senkuboy0-cyber/DuckChat/builds/plugins.json"
+  ]
+}
