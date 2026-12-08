@@ -1,0 +1,22 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/senkuboy0-cyber/DuckChat/builds/DuckChatProvider.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "DuckChatProvider",
+        "internalName": "DuckChatProvider",
+        "authors": [
+            "senkuboy0-cyber"
+        ],
+        "description": "DuckDuckGo AI Chat for CloudStream. Open the provider settings to chat with GPT, Claude, Llama and Mistral models without any account.",
+        "fileSize": 48839,
+        "repositoryUrl": "https://github.com/senkuboy0-cyber/DuckChat",
+        "language": "en",
+        "tvTypes": [
+            "Movie"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/DuckChat/refs/heads/main/DuckChatProvider/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-715fdb413f84d83c6553d8fba9606d13c698d5222a2793d51e54702a115db9e0"
+    }
+]
